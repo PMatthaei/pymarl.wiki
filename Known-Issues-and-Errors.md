@@ -7,7 +7,7 @@
 
 **Setup:** 
 
-Run `bash run.sh python3 src/main.py --config=qmix --env-config=sc2 with env_args.map_name=3m save_model=True`
+Run `bash run.sh all python3 src/main.py --config=qmix --env-config=sc2 with env_args.map_name=3m save_model=True`
 
 **Solution:** Execute command as `sudo`
 
