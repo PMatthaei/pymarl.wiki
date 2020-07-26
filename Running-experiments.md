@@ -16,4 +16,8 @@ Choose your desired hardware (GPUs/CPUs)
 
 ## Running experiments as a background task
 **Note**: Stdout and Stderr are discarded. But the results folder should contain a copy of the output.
+
+
 `nohup run.sh python3 src/main.py --config=vdn --env-config=sc2 with env_args.map_name=25m > /dev/null 2>&1 &`
+
+`screen -d -m -s pymarl sudo bash run.sh python3 src/main.py --config=vdn --env-config=sc2 with env_args.map_name=25m env_args.local_reward_weight=1`
