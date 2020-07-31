@@ -11,9 +11,9 @@ Run `bash run.sh python3 src/main.py --config=qmix --env-config=sc2 with env_arg
 
 **Solution:** Execute command as `sudo`
 
-**Error: Can not login to asa-cluster.lrz.de**
+**Error: docker image error: standard_init_linux.go:211: exec user process caused “exec format error”**
 
-**Solution:** Flush DNS cache. `sudo systemd-resolve --flush-caches`
+**Solution:** Check calls of script and python class if all required arguments are provided.
 
 
 ***
