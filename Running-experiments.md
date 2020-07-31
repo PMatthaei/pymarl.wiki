@@ -1,4 +1,4 @@
-All experiments run VDN with 25 marines environment.
+**Note:** All experiment setups run VDN with 25 marines environment in these examples.
 
 # Running experiments locally via PyCharm
 Change the run configuration of src/main.py
